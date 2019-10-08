@@ -7,3 +7,5 @@
 * Scales
 * Intervals
 * Chord Progressions
+* Music Theory
+* Barre Shapes
