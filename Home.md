@@ -14,3 +14,4 @@ The purpose of Music Pal is to act as a pocket library that helps quiz you over 
 
 ## Needed Components:
 * score tracking
+* record progression over time 
